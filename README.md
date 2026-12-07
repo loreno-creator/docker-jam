@@ -1,7 +1,7 @@
 # Aplikasi Jam Sederhana dengan Docker
  
-**Nama / NIM :** [isi]
-**Kelas       :** RPL
+**Nama / NIM :Loreno Stevano Jelivan/2455208024
+**Kelas       :5 RPL
 **Mata Kuliah :** Komputasi Paralel dan Terdistribusi
  
 ## 1. Deskripsi Aplikasi
