@@ -1,11 +1,11 @@
 # Aplikasi Jam Sederhana dengan Docker
  
-**Nama / NIM :Loreno Stevano Jelivan/2455208024
-**Kelas       :5 RPL
-**Mata Kuliah :** Komputasi Paralel dan Terdistribusi
+Nama / NIM :Loreno Stevano Jelivan/2455208024
+Kelas       :5 RPL
+Mata Kuliah : Komputasi Paralel dan Terdistribusi
  
 ## 1. Deskripsi Aplikasi
-[isi: jelaskan aplikasi jam web, teknologi Flask, fitur zona waktu dan API]
+Aplikasi ini adalah web jam digital sederhana yang dibuat dengan Python Flask dan dijalankan di dalam Docker container. Halaman utama menampilkan jam dan tanggal yang diperbarui setiap detik, dan pengguna bisa memilih zona waktu lewat dropdown (WIB, WITA, WIT, UTC, Tokyo, London, dan New York). Zona waktu bawaan adalah WITA.
  
 ## 2. Struktur Proyek
 - app.py : kode aplikasi Flask
@@ -14,7 +14,7 @@
 - .dockerignore : file yang tidak ikut ke image
  
 ## 3. Penjelasan Dockerfile
-[isi: jelaskan FROM, WORKDIR, COPY, RUN, EXPOSE, CMD dengan bahasa sendiri]
+[
  
 ## 4. Cara Menjalankan
 docker build -t jam-app .
